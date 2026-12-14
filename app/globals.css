@@ -109,6 +109,8 @@ nav li:hover {
 }
 
 
+  /* Hero Section */
+
 .hero {
   display: flex;
   align-items: center;
@@ -153,8 +155,11 @@ nav li:hover {
   opacity: 0.96;
 }
 
+
+/* Section catalogo homepage  */
+
 .catalog {
-  padding: 60px;
+  padding: 100px;
   text-align: center;
 }
 
@@ -166,7 +171,7 @@ nav li:hover {
 .catalog-container {
   display: flex;
   justify-content: space-between;
-  gap: 16px;
+  gap:50px;
   flex-wrap: wrap;
 }
 
@@ -181,7 +186,7 @@ nav li:hover {
 }
 
 article img {
-  width: 100%;
+  width: 200%;
   height: 260px;
   object-fit: cover;
   border-radius: 18px;
@@ -190,7 +195,12 @@ article img {
 
 article h3 {
   font-size: 24px;
+  text-align: center;
 }
+
+
+
+      /* Servicios  */
 
 .services {
   padding: 80px 60px;
@@ -283,6 +293,10 @@ article h3 {
   font-size: 16px;
 }
 
+
+        /* Footer */
+
+
 .footer {
   background-color: #1f1f1f;
   color: white;
@@ -349,7 +363,7 @@ article h3 {
 }
 
 
-/* seccion del catalogo */
+/* Pagina del catalogo */
 
 .catalog-page {
   padding: 220px 70px 120px;
@@ -367,7 +381,7 @@ article h3 {
 .catalog-grid {
   display: flex;
   justify-content: center;
-  gap: 40px;
+  gap: 20px;
   flex-wrap: wrap;
   margin-top: 50px;
 }
@@ -387,8 +401,9 @@ article h3 {
   transform: translateY(-6px);
 }
 
+
 .catalog-card img {
-  width: 100%;
+  width: 300%;
   height: 320px;
   object-fit: cover;
 }
@@ -416,6 +431,7 @@ article h3 {
 
 
 /* seccion detalle de producto  */
+
 .product-page {
   padding: 120px 70px;
   min-height: 100vh;
